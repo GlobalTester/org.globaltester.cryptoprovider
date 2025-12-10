@@ -20,9 +20,6 @@ public class Activator implements BundleActivator {
 		// System.out.println("START Activator bc");
 		Activator.context = bundleContext;
 
-		String str = Cryptoprovider.class.getName();
-		// System.out.println("Cryptoprovider bc: " +str);
-
 		//register service in service registry
 		Cryptoprovider cryptoProvider = ProviderBc.getInstance();
 		bundleContext.registerService(Cryptoprovider.class, cryptoProvider, cryptoProvider.getProperties());
